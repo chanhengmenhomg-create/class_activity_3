@@ -1,0 +1,9 @@
+Scenario Overview
+You are working as a junior developer/documentation assistant in a software company called AUPP Solutions.
+Your team maintains a shared project documentation repository on GitHub.
+
+You (Account A) are the repository owner, and your teammate (Account B) is a contributor who does not have direct write access.
+
+All changes must go through a Fork → Pull Request → Review → Merge process to ensure quality and accountability.
+
+Your task is to simulate this real-world collaboration workflow using GitHub.
